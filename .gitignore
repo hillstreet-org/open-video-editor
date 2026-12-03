@@ -2,6 +2,13 @@
 kit/
 node_modules/
 
+# The Windows app: downloaded portable Node and build output
+app/src-tauri/binaries/
+app/dist/
+
+# Private notes behind the public docs
+docs/private/
+
 # Your footage, renders, style, rules, and keys stay local
 .env
 inbox/*
